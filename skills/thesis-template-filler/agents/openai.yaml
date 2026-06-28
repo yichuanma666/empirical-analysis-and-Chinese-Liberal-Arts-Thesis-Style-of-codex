@@ -1,0 +1,7 @@
+interface:
+  display_name: "论文模板填充工作流"
+  short_description: "将论文初稿严格套入Word模板并保留版式"
+  default_prompt: "Use $thesis-template-filler to fill my thesis draft into the provided Word template while preserving the template formatting."
+
+policy:
+  allow_implicit_invocation: true
